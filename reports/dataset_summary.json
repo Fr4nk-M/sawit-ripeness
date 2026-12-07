@@ -1,0 +1,26 @@
+{
+  "total_files": 4728,
+  "corrupt": 0,
+  "duplicate_exact_dropped": 1,
+  "duplicate_label_conflict_dropped": 0,
+  "near_duplicate_test_vs_train": 0,
+  "near_duplicate_dropped": 0,
+  "split_source": "bawaan dataset (train+val = latih, test = uji)",
+  "n_train": 4009,
+  "n_test": 718,
+  "per_class_train": {
+    "Mentah": 643,
+    "Setengah Matang": 1192,
+    "Matang": 1264,
+    "Terlalu Matang": 563,
+    "Busuk": 347
+  },
+  "per_class_test": {
+    "Mentah": 115,
+    "Setengah Matang": 213,
+    "Matang": 225,
+    "Terlalu Matang": 102,
+    "Busuk": 63
+  },
+  "min_side_px": 256
+}

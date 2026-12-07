@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#34D399"
+backgroundColor = "#06202E"
+textColor = "#EAF6F2"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
